@@ -2,11 +2,13 @@ Welcome to the DataBase wiki!
 
 #DaveOBase System
 
-This part of the DaveOBase system is responsible for only filling up the database warehouse with data. Another system will need to be created 
-to actually grab data from the database warehouse. See here for more info including a UML diagram: 
+**This part of the DaveOBase system is responsible for only filling up the database warehouse with data. Another system will need to be created to actually grab data from the database warehouse.** 
 
-![](http://jira.martellotech.com:8080/browse/MWV-511)
-The flow of the system will be described first.
+See here for more info including a UML diagram: 
+
+http://jira.martellotech.com:8080/browse/MWV-511
+
+### The flow of the system will be described first.
 
 The first step is to make a JDBC connection to the database warehouse. Once this connection is made, data which is used to create the JDBC
 connections to the various instances is stored in a list. This data contains the hostname, the database name, and the username to be used to 
@@ -52,6 +54,5 @@ of the job info need such as the select statement, the table name, and the SQL s
 well as a connection of a single instance. This class implements the selectData method which grabs data from all the instances based the SQL
 select statement. It also contains an insertData method which is used to insert the data collected from the selectData method into the 
 specified table in the database warehouse. The runScript method runs a generic script on the database warehouse. 
-
 
 
